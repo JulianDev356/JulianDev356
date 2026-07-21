@@ -19,7 +19,7 @@
 <Br>
 <h1>A Little about me! 😎</h1>
 
-- 🏫 I'm a first-semester Software Engineering student.
+- 🏫 I'm a second-semester Software Engineering student.
 - 💻 I usually work on Front-End projects and UI-focused web pages.
 - 🌱 I'm currently learning new technologies, including Back-End development and AI fundamentals.
 - 🚀 I'm always looking for new experiences and opportunities to grow as a developer.
